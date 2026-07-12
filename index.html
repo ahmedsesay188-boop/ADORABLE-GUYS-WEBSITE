@@ -1,0 +1,112 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+    <head> 
+        <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <title>Adorable Guys Org</title> 
+         <link rel="preconnect" href="https://fonts.googleapis.com">
+          <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet"> 
+          <link rel="stylesheet" href="style.css"> 
+        </head>
+         <body>
+        <header id="site-header"> 
+            <nav class="navbar"> 
+                <a href="#home" class="logo"> 
+                    <img src="us.jpg" alt="Adorable Guys Org logo" class="logo-img" onerror="this.style.display='none'"> 
+                    <span>ADORABLE GUYS<small>ORG</small></span> 
+                </a> 
+                <ul class="nav-links" id="nav-links"> 
+                    <li><a href="#home">Home</a></li> 
+                    <li><a href="#about">About</a></li> 
+                    <li><a href="#flyers">Flyers</a></li>
+                     <li><a href="#tickets">Tickets</a></li>
+                      <li><a href="#contact">Contact</a></li>
+                     </ul>
+                      <a href="tel:078470683" class="call-btn">Call Us</a>
+                       <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                         <span></span><span></span><span></span>
+                         </button> </nav> </header>
+                          <section id="home" class="hero"> 
+                            <div class="hero-content"> 
+                                <p class="eyebrow">Fourah Bay, Freetown</p> 
+                                <h1>ADORABLE<br>GUYS <span>ORG</span></h1>
+                                 <p class="motto">"Our mission is to achieve our vision"</p>
+                                  <div class="hero-buttons"> 
+                                    <a href="#tickets" class="btn btn-primary">get tickets</a>
+                                     <a href="#flyers" class="btn btn-outline">See Flyers</a> 
+                                    </div> </div> </section> 
+                                    <!-- ===== ABOUT ===== -->
+                                      <section id="about" class="about"> 
+                                        <div class="section-head"> 
+                                            <p class="tag">Who we are</p>
+                                             <h2>About the Org</h2> 
+                                            </div> <div class="about-grid">
+                                                 <p class="about-text"> Adorable Guys Org is a community-driven group dedicated to bringing people together through unforgettable events. We've organized two carnivals so far, and we're just getting started. Whether you're here for the music, the energy, or the people — there's something for everyone. </p> 
+                                                 <div class="stats"> 
+                                                    <div class="stat"><span class="stat-num" data-count="2">0</span><span class="stat-label">Carnivals Organized</span></div>
+                                                     <div class="stat"><span class="stat-num" data-count="100">0</span><span class="stat-label">% Adorable</span></div> 
+                                                     <div class="stat"><span class="stat-num" data-count="1">0</span><span class="stat-label">Location, Fourah Bay</span></div>
+                                                     </div> </div> </section> 
+                                                     <!-- ===== FLYERS ===== --> 
+                                                      <section id="flyers" class="flyers">                  
+                                                 <div class="section-head"> 
+                                                <p class="tag">What's coming</p>
+                                                <h2>Latest Flyers</h2> </div> 
+                                                <div class="flyer-grid" id="flyer-grid">
+                                                     <!-- Rendered by JS from the FLYERS array in script.js -->
+                                                     </div> 
+                                                    </section>
+                                                      <!-- ===== TICKETS ===== --> 
+                                                       <section id="tickets" class="tickets">
+                                                         <div class="section-head"> 
+                                                            <p class="tag">Don't miss out</p>
+                                                             <h2>Buy Tickets</h2> 
+                                                            </div>
+                                                              <div class="ticket-grid" id="ticket-grid">
+                                                                 <!-- Rendered by JS from the EVENTS array in script.js -->
+                                                                 </div> </section> 
+                                                                 <!-- ===== CONTACT ===== --> 
+                                                                  <section id="contact" class="contact">
+                                                                     <div class="section-head">
+                                                                         <p class="tag">Get in touch</p> 
+                                                                         <h2>Contact Us</h2>
+                                                                         </div> 
+                                                                         <div class="contact-grid"> 
+                                                                            <div class="contact-info"> 
+                                                                                <div class="info-row"> 
+                                                                                    <span class="info-label">Location</span> 
+                                                                                    <span>Forster Street, Fourah Bay</span> 
+                                                                                <div class="info-row"> 
+                                                                                    <span class="info-label">Phone</span> 
+                                                                                    <a href="tel:078470683">078 470 683</a> 
+                                                                                </div> 
+                                                                                <div class="info-row"> 
+                                                                                    <span class="info-label">Email</span> 
+                                                                                    <a href="mailto:ahmedsesay188@gmail.com">ahmedsesay188@gmail.com</a>
+                                                                                 </div>
+                                                                                 </div>
+                                                                                  <form class="contact-form" id="contact-form">
+                                                                                     <input type="text" placeholder="Your name" required> 
+                                                                                     <input type="email" placeholder="Your email" required> 
+                                                                                     <textarea placeholder="Message" rows="4" required></textarea> 
+                                                                                      <button type="submit" class="btn btn-primary">Send Message</button> 
+                                                                                    </form> 
+                                                                                </div>
+                                                                             </section>
+                                                                                     <!-- ===== FLYER MODAL (lightbox) ===== -->
+                                                                                       <div class="modal" id="flyer-modal"> 
+                                                                                        <div class="modal-content">
+                                                                                             <button class="modal-close" id="modal-close">&times;</button>
+                                                                                              <img id="modal-img" src="" alt="Flyer preview"> 
+                                                                                              <h3 id="modal-title"></h3>
+                                                                                               <p id="modal-date"></p>
+                                                                                             </div>
+                                                                                            </div>
+                                                                                             <!-- ===== FOOTER ===== --> 
+                                                                                              <footer class="site-footer"> 
+                                                                                                <p class="footer-motto">Adorable, we all able!</p> 
+                                                                                                <p class="footer-copy">&copy; <span id="year"></span> Adorable Guys Org. All rights reserved.</p>
+                                                                                             </footer>
+                                                                                              <div class="toast" id="toast"></div>
+                                                                                              <script src="script.js"></script>
+                                                                                             </body>
+                                                                                              </html>
